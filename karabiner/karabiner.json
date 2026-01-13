@@ -85,31 +85,23 @@
                         "description": "Switch to or launch Obsidian with Command+E",
                         "manipulators": [
                             {
-                                "type": "basic",
+                                "conditions": [
+                                    {
+                                        "bundle_identifiers": [
+                                            "md.obsidian"
+                                        ],
+                                        "type": "frontmost_application_unless"
+                                    }
+                                ],
                                 "from": {
                                     "key_code": "e",
                                     "modifiers": {
-                                        "mandatory": [
-                                            "command"
-                                        ],
-                                        "optional": [
-                                            "any"
-                                        ]
+                                        "mandatory": ["command"],
+                                        "optional": ["any"]
                                     }
                                 },
-                                "to": [
-                                    {
-                                        "shell_command": "osascript -e 'tell application \"Obsidian\" to activate'"
-                                    }
-                                ],
-                                "conditions": [
-                                    {
-                                        "type": "frontmost_application_unless",
-                                        "bundle_identifiers": [
-                                            "md.obsidian"
-                                        ]
-                                    }
-                                ]
+                                "to": [{ "shell_command": "osascript -e 'tell application \"Obsidian\" to activate'" }],
+                                "type": "basic"
                             }
                         ]
                     }

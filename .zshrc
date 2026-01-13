@@ -60,10 +60,45 @@ export PATH="${PATH}:${ANDROID_HOME}/emulator"
 # mise
 eval "$(mise activate zsh)"
 
-# medjedctl completion
-source /Users/rtosa/work/credential_manager/zsh/medjedctl.zsh
-
 # java
 export JAVA_HOME=$(/usr/libexec/java_home -v 17)
 export PATH=$JAVA_HOME/bin:$PATH
 
+# VS Code の統合ターミナル内だけ Shell Integration を有効化
+if [[ "$TERM_PROGRAM" == "vscode" ]]; then
+  source "$(code --locate-shell-integration-path zsh)"
+fi
+# medjedctl completion
+source /Users/rtosa/work/search-fe/credential_manager/zsh/medjedctl.zsh
+
+alias claude-model-switch='bash /Users/rtosa/.claude/model-switch-tools/switch_model.sh'
+alias claude-model-toggle='bash /Users/rtosa/.claude/model-switch-tools/toggle_model.sh'
+
+# cc-throttle aliases (npx based)
+alias run-throttle="bash /Users/rtosa/.claude/cc-throttle/run_throttle.sh"
+alias stop-throttle="bash /Users/rtosa/.claude/cc-throttle/stop_throttle.sh"
+
+# Codex CLI API Key
+export OPENAI_CODEX_API_KEY="ck-rtosa-7TmyPo85RdPYvidSyJCAtR5k6Bad"
+export PATH="$HOME/.local/bin:$PATH"
+
+# bun completions
+[ -s "/Users/rtosa/.bun/_bun" ] && source "/Users/rtosa/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
+alias claude-mem='/Users/rtosa/.bun/bin/bun "/Users/rtosa/.claude/plugins/marketplaces/thedotmack/plugin/scripts/worker-service.cjs"'
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
+# --- Claude Code AWS Credentials Start ---
+# Claude Code AWS認証情報 - 2026/1/8 22:51:38に生成
+export AWS_REGION="us-east-1"
+export AWS_ACCESS_KEY_ID="test"
+export AWS_SECRET_ACCESS_KEY="test"
+export AWS_SESSION_TOKEN="ck-rtosa-7TmyPo85RdPYvidSyJCAtR5k6Bad"
+# --- Claude Code AWS Credentials End ---
