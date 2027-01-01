@@ -1,0 +1,16 @@
+__pycache__/
+/local.tiur.backup.plist
+.env*
+*.pem
+*.key
+*.p12
+*.pfx
+*.json
+*.conf
+*.log
+*.success
+*.failure
+backup-folder-id
+enabled-backup
+.workspace/
+.agents-workspace/

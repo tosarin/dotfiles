@@ -1,0 +1,3 @@
+interface:
+  display_name: "Tiur Inbox"
+  short_description: "Tiurのinboxにある未整理原本を確認し、所属判定、振り分け、保留の報告を行う。"

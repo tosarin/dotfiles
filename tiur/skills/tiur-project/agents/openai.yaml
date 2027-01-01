@@ -1,0 +1,3 @@
+interface:
+  display_name: "Tiur Project"
+  short_description: "Tiurのプロジェクト作成、親子・依存、移動、休止・再開・終了と入口の整合確認に使う。"

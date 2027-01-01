@@ -1,0 +1,3 @@
+interface:
+  display_name: "Tiur Todo"
+  short_description: "Tiurでやることの作成、今週の横断取得、進捗・完了・再開、分割と通知希望を扱う。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Drive とスプレッドシート"
+  short_description: "このMacのgwscliでDriveとのファイル受け渡し、検索、スプシ編集を行う"
+  default_prompt: "$google-drive-gwscli を使って、指定したGoogleスプレッドシートの構成を確認してください。"

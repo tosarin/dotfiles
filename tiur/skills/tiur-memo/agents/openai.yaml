@@ -1,0 +1,3 @@
+interface:
+  display_name: "Tiur Memo"
+  short_description: "Tiurに思いつきや本人のメモを記録・先頭追記し、依頼時に整理して転記する。"
